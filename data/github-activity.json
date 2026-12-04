@@ -1,6 +1,6 @@
 {
   "username": "chloeatwood",
-  "generated_at": "2026-12-03T15:42:08.396078+00:00",
+  "generated_at": "2026-12-04T21:24:16.532789+00:00",
   "currently_working_on": [
     {
       "repo": "BookScout",
@@ -387,9 +387,28 @@
     "2026-11-30": 0,
     "2026-12-01": 6,
     "2026-12-02": 4,
-    "2026-12-03": 1
+    "2026-12-03": 4,
+    "2026-12-04": 4
   },
   "recent_commits": [
+    {
+      "repo": "chloeatwood/Paul-and-Chloe-Wedding",
+      "message": "making some updates",
+      "sha": "657a07e",
+      "date": "2026-12-04T21:18:52Z"
+    },
+    {
+      "repo": "chloeatwood/Paul-and-Chloe-Wedding",
+      "message": "Starting project template",
+      "sha": "9f93dd0",
+      "date": "2026-12-04T20:46:21Z"
+    },
+    {
+      "repo": "chloeatwood/Paul-and-Chloe-Wedding",
+      "message": "Initial commit",
+      "sha": "311db7c",
+      "date": "2026-12-04T20:43:57Z"
+    },
     {
       "repo": "chloeatwood/bcs-prototype",
       "message": "Adding project",
@@ -419,27 +438,23 @@
       "message": "Fixing navigation issues and adding an About BookScout page",
       "sha": "ad5467e",
       "date": "2026-09-12T16:13:33Z"
-    },
-    {
-      "repo": "chloeatwood/BookScout",
-      "message": "Updating README and schema info and bugs notes",
-      "sha": "6e3e941",
-      "date": "2026-09-11T21:58:58Z"
-    },
-    {
-      "repo": "chloeatwood/BookScout",
-      "message": "Worked on search through own books funtionality",
-      "sha": "5330601",
-      "date": "2026-09-11T21:50:01Z"
-    },
-    {
-      "repo": "chloeatwood/BookScout",
-      "message": "Can now add/remove books, updates books, lists are updated to pull from users books and not use dummy data",
-      "sha": "45b58df",
-      "date": "2026-09-11T21:46:32Z"
     }
   ],
   "recently_updated_repos": [
+    {
+      "name": "Paul-and-Chloe-Wedding",
+      "url": "https://github.com/chloeatwood/Paul-and-Chloe-Wedding",
+      "description": null,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-04T21:18:57Z"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/chloeatwood/Portfolio",
+      "description": null,
+      "language": "HTML",
+      "pushed_at": "2026-12-03T15:42:12Z"
+    },
     {
       "name": "bcs-prototype",
       "url": "https://github.com/chloeatwood/bcs-prototype",
@@ -455,13 +470,6 @@
       "pushed_at": "2026-12-03T00:52:16Z"
     },
     {
-      "name": "Portfolio",
-      "url": "https://github.com/chloeatwood/Portfolio",
-      "description": null,
-      "language": "HTML",
-      "pushed_at": "2026-12-02T11:37:51Z"
-    },
-    {
       "name": "BookScout",
       "url": "https://github.com/chloeatwood/BookScout",
       "description": "Personal Project Book Tracker. Hopefully will one day track the prices of books from different websites so that a user can find the cheapest option to buy a book.",
@@ -474,47 +482,40 @@
       "description": "The space I am using in an attempt to learn ML and AI concepts",
       "language": "Python",
       "pushed_at": "2026-09-11T16:33:01Z"
-    },
-    {
-      "name": "Expedia-clone",
-      "url": "https://github.com/chloeatwood/Expedia-clone",
-      "description": "Clone of Expedia.in which is basically a travel helping hand website, where one can book flights, trains and hotels also explore places.",
-      "language": "JavaScript",
-      "pushed_at": "2026-09-04T19:31:50Z"
     }
   ],
   "languages": [
     {
       "language": "JavaScript",
-      "percent": 20.0
+      "percent": 23.1
     },
     {
       "language": "Python",
-      "percent": 20.0
+      "percent": 19.2
     },
     {
       "language": "HTML",
-      "percent": 16.0
+      "percent": 15.4
     },
     {
       "language": "C",
-      "percent": 16.0
+      "percent": 15.4
     },
     {
       "language": "CSS",
-      "percent": 12.0
+      "percent": 11.5
     },
     {
       "language": "C#",
-      "percent": 8.0
+      "percent": 7.7
     },
     {
       "language": "TypeScript",
-      "percent": 4.0
+      "percent": 3.8
     },
     {
       "language": "C++",
-      "percent": 4.0
+      "percent": 3.8
     }
   ]
 }
