@@ -1,6 +1,6 @@
 {
   "username": "chloeatwood",
-  "generated_at": "2026-12-04T21:24:16.532789+00:00",
+  "generated_at": "2026-12-05T21:10:47.632976+00:00",
   "currently_working_on": [
     {
       "repo": "BookScout",
@@ -388,9 +388,16 @@
     "2026-12-01": 6,
     "2026-12-02": 4,
     "2026-12-03": 4,
-    "2026-12-04": 4
+    "2026-12-04": 4,
+    "2026-12-05": 1
   },
   "recent_commits": [
+    {
+      "repo": "chloeatwood/Portfolio",
+      "message": "Some end of semester updates'",
+      "sha": "a1a30f0",
+      "date": "2026-12-05T20:22:48Z"
+    },
     {
       "repo": "chloeatwood/Paul-and-Chloe-Wedding",
       "message": "making some updates",
@@ -432,28 +439,22 @@
       "message": "Setting up some stuff for the backend.",
       "sha": "212c73f",
       "date": "2026-09-12T19:05:31Z"
-    },
-    {
-      "repo": "chloeatwood/BookScout",
-      "message": "Fixing navigation issues and adding an About BookScout page",
-      "sha": "ad5467e",
-      "date": "2026-09-12T16:13:33Z"
     }
   ],
   "recently_updated_repos": [
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/chloeatwood/Portfolio",
+      "description": null,
+      "language": "HTML",
+      "pushed_at": "2026-12-05T20:22:59Z"
+    },
     {
       "name": "Paul-and-Chloe-Wedding",
       "url": "https://github.com/chloeatwood/Paul-and-Chloe-Wedding",
       "description": null,
       "language": "JavaScript",
       "pushed_at": "2026-12-04T21:18:57Z"
-    },
-    {
-      "name": "Portfolio",
-      "url": "https://github.com/chloeatwood/Portfolio",
-      "description": null,
-      "language": "HTML",
-      "pushed_at": "2026-12-03T15:42:12Z"
     },
     {
       "name": "bcs-prototype",
