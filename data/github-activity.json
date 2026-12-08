@@ -1,6 +1,6 @@
 {
   "username": "chloeatwood",
-  "generated_at": "2026-12-06T21:07:32.924683+00:00",
+  "generated_at": "2026-12-08T02:49:39.027426+00:00",
   "currently_working_on": [
     {
       "repo": "BookScout",
@@ -383,9 +383,17 @@
     "2026-12-03": 4,
     "2026-12-04": 4,
     "2026-12-05": 1,
-    "2026-12-06": 0
+    "2026-12-06": 0,
+    "2026-12-07": 1,
+    "2026-12-08": 0
   },
   "recent_commits": [
+    {
+      "repo": "chloeatwood/CPRE4310-Final-Project",
+      "message": "Merge pull request #1 from chloeatwood/task-4",
+      "sha": "20ec299",
+      "date": "2026-12-07T20:43:03Z"
+    },
     {
       "repo": "chloeatwood/Portfolio",
       "message": "Some end of semester updates'",
@@ -427,21 +435,22 @@
       "message": "Initial commit",
       "sha": "05cbba8",
       "date": "2026-11-24T19:57:17Z"
-    },
-    {
-      "repo": "chloeatwood/BookScout",
-      "message": "Setting up some stuff for the backend.",
-      "sha": "212c73f",
-      "date": "2026-09-12T19:05:31Z"
     }
   ],
   "recently_updated_repos": [
+    {
+      "name": "CPRE4310-Final-Project",
+      "url": "https://github.com/chloeatwood/CPRE4310-Final-Project",
+      "description": null,
+      "language": "Python",
+      "pushed_at": "2026-12-07T20:43:03Z"
+    },
     {
       "name": "Portfolio",
       "url": "https://github.com/chloeatwood/Portfolio",
       "description": null,
       "language": "HTML",
-      "pushed_at": "2026-12-05T21:10:51Z"
+      "pushed_at": "2026-12-06T21:07:36Z"
     },
     {
       "name": "Paul-and-Chloe-Wedding",
@@ -456,13 +465,6 @@
       "description": "SE3290 prototype",
       "language": "JavaScript",
       "pushed_at": "2026-12-03T00:56:16Z"
-    },
-    {
-      "name": "CPRE4310-Final-Project",
-      "url": "https://github.com/chloeatwood/CPRE4310-Final-Project",
-      "description": null,
-      "language": "CSS",
-      "pushed_at": "2026-12-03T00:52:16Z"
     },
     {
       "name": "BookScout",
@@ -481,12 +483,12 @@
   ],
   "languages": [
     {
-      "language": "JavaScript",
+      "language": "Python",
       "percent": 23.1
     },
     {
-      "language": "Python",
-      "percent": 19.2
+      "language": "JavaScript",
+      "percent": 23.1
     },
     {
       "language": "HTML",
@@ -498,7 +500,7 @@
     },
     {
       "language": "CSS",
-      "percent": 11.5
+      "percent": 7.7
     },
     {
       "language": "C#",
