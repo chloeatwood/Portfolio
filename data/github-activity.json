@@ -1,6 +1,6 @@
 {
   "username": "chloeatwood",
-  "generated_at": "2026-12-11T06:26:47.109864+00:00",
+  "generated_at": "2026-12-12T06:24:13.392415+00:00",
   "currently_working_on": [
     {
       "repo": "BookScout",
@@ -388,9 +388,16 @@
     "2026-12-08": 0,
     "2026-12-09": 0,
     "2026-12-10": 0,
-    "2026-12-11": 0
+    "2026-12-11": 1,
+    "2026-12-12": 0
   },
   "recent_commits": [
+    {
+      "repo": "chloeatwood/CPRE4310-Final-Project",
+      "message": "Merge pull request #2 from lazyLegend05/task-5-defense",
+      "sha": "07a39ae",
+      "date": "2026-12-11T20:12:48Z"
+    },
     {
       "repo": "chloeatwood/CPRE4310-Final-Project",
       "message": "Merge pull request #1 from chloeatwood/task-4",
@@ -432,28 +439,22 @@
       "message": "Put project into repo and updated README",
       "sha": "44eb11e",
       "date": "2026-11-24T20:47:10Z"
-    },
-    {
-      "repo": "chloeatwood/CPRE4310-Final-Project",
-      "message": "Initial commit",
-      "sha": "05cbba8",
-      "date": "2026-11-24T19:57:17Z"
     }
   ],
   "recently_updated_repos": [
-    {
-      "name": "Portfolio",
-      "url": "https://github.com/chloeatwood/Portfolio",
-      "description": null,
-      "language": "HTML",
-      "pushed_at": "2026-12-10T03:58:00Z"
-    },
     {
       "name": "CPRE4310-Final-Project",
       "url": "https://github.com/chloeatwood/CPRE4310-Final-Project",
       "description": null,
       "language": "Python",
-      "pushed_at": "2026-12-07T20:43:03Z"
+      "pushed_at": "2026-12-11T20:12:48Z"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/chloeatwood/Portfolio",
+      "description": null,
+      "language": "HTML",
+      "pushed_at": "2026-12-11T06:26:50Z"
     },
     {
       "name": "Paul-and-Chloe-Wedding",
